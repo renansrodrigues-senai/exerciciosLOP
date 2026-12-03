@@ -1,0 +1,21 @@
+
+real valorCompra
+real desconto
+real valorFinal
+
+ler(valorCompra)
+
+enquanto valorCompra <= 0.0:
+    escrever("Erro! Valor negativo")
+    ler(valorCompra)
+
+se valorCompra < 100.0 :
+    desconto <- valorCompra * 0.10
+    #escrever(desconto)
+    
+senão: 
+    desconto <- valorCompra * 0.05
+    #escrever(valorCompra - desconto)
+    
+valorFinal <- valorCompra - desconto
+escrever("Valor final: R$" + valorFinal)

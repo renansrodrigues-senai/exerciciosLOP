@@ -1,0 +1,13 @@
+inteiro num
+
+ler(num)
+
+inteiro resultado <- num mod 2
+
+se resultado != 0:
+    resultado <- num + 5
+    escrever("O número " + num + " é par e soma com 5: " + resultado)
+
+senão:
+    resultado <- num + 8
+    escrever("O número " + num + " é ímpar e soma com 8: " + resultado)

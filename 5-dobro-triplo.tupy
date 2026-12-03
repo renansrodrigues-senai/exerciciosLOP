@@ -1,0 +1,16 @@
+# declaracao
+real num
+real resultado
+
+# entrada
+ler (num)
+
+#saída
+se num >=0.0:
+    resultado <- num * 2 
+    escrever ("O número é positivo. Dobro: ", resultado)
+    
+senão: resultado <- num * 3 
+escrever("O número é negativo. Triplo: ", resultado)
+
+

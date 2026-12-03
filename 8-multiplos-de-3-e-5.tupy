@@ -1,0 +1,9 @@
+inteiro num
+ler(num)
+
+se num mod 3 = 0 e num mod 5 = 0:
+
+    escrever("É múltiplo de 3 e 5")
+
+senão:
+    escrever("Não é múltiplo de 3 e 5")

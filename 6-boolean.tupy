@@ -1,0 +1,11 @@
+
+logico a,b
+
+a <- verdadeiro
+b <- verdadeiro
+
+se a e b = verdadeiro:
+    escrever("Ambos são verdadeiros")
+
+senão:
+    escrever("Ambos são falsos")
